@@ -1,0 +1,72 @@
+{
+    "banker_password": "63fa63251956349e4500f7b45c95d16ec5d5c29152553376309ae1790f4cf9f2",
+    "accounts": {
+        "ACC1001": {
+            "acc_num": "ACC1001",
+            "name": "Arghyadeep Roy",
+            "password": "f13543adf4c444516c627c38aa7003e2f180722eaac1cdcac4dd55326cd04da9",
+            "balance": 10800.0,
+            "transactions": [
+                {
+                    "type": "Initial Deposit",
+                    "amount": 1000.0,
+                    "balance": 1000.0,
+                    "date": "2025-10-27 23:19:11"
+                },
+                {
+                    "type": "Deposit",
+                    "amount": 10000.0,
+                    "balance": 11000.0,
+                    "date": "2025-10-27 23:20:01"
+                },
+                {
+                    "type": "Withdrawal",
+                    "amount": 200.0,
+                    "balance": 10800.0,
+                    "date": "2025-10-27 23:20:07"
+                }
+            ]
+        },
+        "ACC1002": {
+            "acc_num": "ACC1002",
+            "name": "Arghyadeep",
+            "password": "f13543adf4c444516c627c38aa7003e2f180722eaac1cdcac4dd55326cd04da9",
+            "balance": 100.0,
+            "transactions": [
+                {
+                    "type": "Initial Deposit",
+                    "amount": 100.0,
+                    "balance": 100.0,
+                    "date": "2025-10-27 23:24:08"
+                }
+            ]
+        },
+        "ACC1003": {
+            "acc_num": "ACC1003",
+            "name": "Aritra Ghosh",
+            "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+            "balance": 0,
+            "transactions": []
+        },
+        "ACC1004": {
+            "acc_num": "ACC1004",
+            "name": "Ab",
+            "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+            "balance": 25000.0,
+            "transactions": [
+                {
+                    "type": "Initial Deposit",
+                    "amount": 10000.0,
+                    "balance": 10000.0,
+                    "date": "2026-05-17 21:13:24"
+                },
+                {
+                    "type": "Deposit",
+                    "amount": 15000.0,
+                    "balance": 25000.0,
+                    "date": "2026-05-17 21:13:54"
+                }
+            ]
+        }
+    }
+}
